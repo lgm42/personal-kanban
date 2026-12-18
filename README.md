@@ -1,15 +1,15 @@
-# Personal Kanban Editor for VS Code 📋
+# Markban — extra simple Kanban in Markdown 📋
 
 ![VS Code Extension](https://img.shields.io/badge/VS%20Code-Extension-blue?logo=visualstudiocode)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-> **This is a fork** of [andres-castro-engr/personal-kanban](https://github.com/andres-castro-engr/personal-kanban)
+> **Markban is a fork** of [Personal Kanban MD](https://github.com/andres-castro-engr/personal-kanban)
 > by andres-castro-engr, released under the MIT License. It fixes a data-loss bug and trims the
 > interface down to the essentials. See [Changes in this fork](#-changes-in-this-fork) for what
 > changed and why.
 
 <p align="center">
-  <img src="assets/demo.gif" alt="Personal Kanban demo: create a board from the template, add and tag cards, move them across columns" width="960" />
+  <img src="assets/demo.gif" alt="Markban demo: create a board from the template, add and tag cards, move them across columns" width="960" />
 </p>
 
 <p align="center"><a href="assets/demo.mp4">Watch the demo as a video (MP4)</a></p>

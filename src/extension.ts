@@ -8,7 +8,7 @@ export class KanbanEditorProvider implements vscode.CustomTextEditorProvider {
   public static register(context: vscode.ExtensionContext): vscode.Disposable {
     const provider = new KanbanEditorProvider(context);
     // Keep the webview alive while its tab is hidden, so switching tabs does not reload it
-    return vscode.window.registerCustomEditorProvider('kanbanViewer.option', provider, {
+    return vscode.window.registerCustomEditorProvider('markban.board', provider, {
       webviewOptions: { retainContextWhenHidden: true }
     });
   }

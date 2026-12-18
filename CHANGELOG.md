@@ -1,8 +1,16 @@
 # Change Log
 
-All notable changes to the "personal-kanban-md" extension will be documented in this file.
+All notable changes to the "markban" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
+
+## [1.3.0] - 2026-12-18
+
+### Changed
+
+- Renamed to **Markban — extra simple Kanban in Markdown** (extension ID `lgm42.markban`), so it is
+  not confused with the original Personal Kanban MD extension.
+- The custom editor view type is now `markban.board`, so both extensions can be installed side by side.
 
 ## [1.2.0] - 2026-12-18
 
